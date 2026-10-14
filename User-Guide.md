@@ -33,6 +33,7 @@ Install the package `enigma2-plugin-extensions-samsungtvcockpit`. It needs these
 | `enigma2-plugin-extensions-epgimport` | importing the programme guide |
 | `enigma2-plugin-skincomponents-componentscockpit` | common screen components |
 | `enigma2-plugin-systemplugins-jobcockpit` | background jobs |
+| `enigma2-plugin-systemplugins-streamproxycockpit` | the stream proxy: plays and records the streams |
 
 Your receiver needs a working internet connection. The channels depend on the region, see [Available regions](#available-regions).
 
